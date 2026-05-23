@@ -1,0 +1,15 @@
+{
+    "luau-lsp.fflags.sync": false,
+    "luau-lsp.ignoreGlobs": [
+        "**/_Index/**",
+        "**/*.d.luau"
+    ],
+    "luau-lsp.types.definitionFiles": {
+        "@gmod": "./out.d.luau"
+    },
+    "luau-lsp.types.documentationFiles": [
+        // "./out.docs.json"
+    ],
+    "luau-lsp.platform.type": "standard",
+    "luau-lsp.fflags.enableNewSolver": true
+}

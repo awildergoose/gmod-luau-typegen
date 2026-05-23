@@ -1,0 +1,20 @@
+{
+    "name": "gmod-luau-typegen",
+    "module": "src/index.ts",
+    "type": "module",
+    "private": true,
+    "devDependencies": {
+        "@types/bun": "latest"
+    },
+    "peerDependencies": {
+        "typescript": "^5"
+    },
+    "scripts": {
+        "generate": "bun src/index.ts",
+        "generate_namespaces": "bun src/index.ts --generate-namespaces",
+        "dev": "bun --watch src/index.ts"
+    },
+    "dependencies": {
+        "zod": "^4.4.3"
+    }
+}
